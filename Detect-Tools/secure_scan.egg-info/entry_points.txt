@@ -1,0 +1,2 @@
+[console_scripts]
+secure-scan = secure_scan.cli:main

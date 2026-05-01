@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: secure-scan
+Version: 0.1.0
+Summary: Smart Contract Security Scanner for EVM-based Solidity
+Author: SecureScan Team
+Requires-Python: >=3.10
+Requires-Dist: slither-analyzer>=0.10.0
+Requires-Dist: rich>=13.0.0
+Requires-Dist: click>=8.0.0
